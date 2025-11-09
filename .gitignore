@@ -1,0 +1,16 @@
+# python things
+__pycache__/
+*.pyc
+
+# venv
+.venv/
+
+# data
+data/raw/
+data/processed/
+
+# notebooks auto checkpoints
+.ipynb_checkpoints/
+
+# OS files
+.DS_Store
